@@ -9,15 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://kpavith-dev.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-00705f?style=for-the-badge" />
-  </a>
-  <a href="https://www.linkedin.com/in/paviththiran-ketheeswaran-3542a4336/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/kpavith-dev">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
+  <a href="https://kpavith-dev.github.io"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/paviththiran-ketheeswaran-3542a4336/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/kpavith-dev"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:pavipavi0308@gmail.com"><img src="https://img.shields.io/badge/Email-B3261E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -198,15 +193,10 @@ A group project focused on predicting hospital patient readmission using the Dia
 I'm interested in connecting with developers, engineers, and technology enthusiasts to share knowledge, collaborate on projects, and explore new opportunities.
 
 <p align="center">
-  <a href="https://kpavith-dev.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-00705f?style=for-the-badge" />
-  </a>
-  <a href="https://www.linkedin.com/in/paviththiran-ketheeswaran-3542a4336/">
-    <img src="https://img.shields.io/badge/LinkedIn-Paviththiran-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/kpavith-dev">
-    <img src="https://img.shields.io/badge/GitHub-kpavith--dev-black?style=for-the-badge&logo=github" />
-  </a>
+  <a href="https://kpavith-dev.github.io"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/paviththiran-ketheeswaran-3542a4336/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/kpavith-dev"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:pavipavi0308@gmail.com"><img src="https://img.shields.io/badge/Email-B3261E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
