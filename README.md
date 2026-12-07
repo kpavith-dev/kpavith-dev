@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi, I'm Paviththiran 👋</h1>
 
 <h3 align="center">
@@ -10,6 +9,9 @@
 </p>
 
 <p align="center">
+  <a href="https://kpavith-dev.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-00705f?style=for-the-badge" />
+  </a>
   <a href="https://www.linkedin.com/in/paviththiran-ketheeswaran-3542a4336/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
@@ -122,17 +124,25 @@ A responsive e-commerce application featuring product browsing, searching, filte
 
 An ongoing native Android development project focused on simplifying internship management and connecting student skills with internship opportunities.
 
-**Technologies:** Kotlin, Android, Jetpack Compose, Material 3.
+**Technologies:** Kotlin, Android, Jetpack Compose, Material 3, Firebase.
 
-🔗 [View Repository](https://github.com/kpavith-dev/Student-Internship-Management)
+🔗 [View Repository](https://github.com/kpavith-dev/Student-Internship-Management/tree/main-dev)
 
-### 4. HarborX – Fish Harbor Management Platform
+### 4. SyncShare – Peer-to-Peer File Sharing
 
-A collaborative university software project focused on developing a digital platform for fish harbor management, connecting stakeholders and streamlining harbor operations.
+A team-built Java application for secure file transfers over local networks. My work included application settings, connecting the JavaFX interface to the networking services, error handling and tests.
 
-**Project Type:** Team-based Software Development.
+**Technologies:** Java, JavaFX.
 
-🔗 [View Team Project](https://github.com/Fish-Harbor-Catch/HarborX)
+🔗 [View Team Project](https://github.com/Aarsan2365/SyncShare_)
+
+### 5. LabTrack – Lab Submission Portal
+
+A team project for lab schedules, assignments and submissions. I worked on quality assurance with white-box, boundary and Cucumber tests.
+
+**Technologies:** Node.js, Express.js, React, MongoDB.
+
+🔗 [View Team Project](https://github.com/Sanjith-ux/AutoGrader-QA)
 
 ---
 
@@ -144,11 +154,7 @@ Currently exploring practical applications of Machine Learning through academic 
 
 A group project focused on predicting hospital patient readmission using the Diabetes 130-US Hospitals dataset.
 
-Areas of work:
-- Data preprocessing and exploratory data analysis.
-- Feature analysis and preparation.
-- Training and evaluating multiple machine learning models.
-- Comparing model performance and evaluation metrics.
+**Status:** In progress.
 
 ---
 
@@ -192,6 +198,9 @@ Areas of work:
 I'm interested in connecting with developers, engineers, and technology enthusiasts to share knowledge, collaborate on projects, and explore new opportunities.
 
 <p align="center">
+  <a href="https://kpavith-dev.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-00705f?style=for-the-badge" />
+  </a>
   <a href="https://www.linkedin.com/in/paviththiran-ketheeswaran-3542a4336/">
     <img src="https://img.shields.io/badge/LinkedIn-Paviththiran-blue?style=for-the-badge&logo=linkedin" />
   </a>
